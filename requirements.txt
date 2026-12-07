@@ -1,0 +1,6 @@
+# Python dependencies for the FastAPI backend.
+# NOTE: This root file exists to prevent pip mis-detection on hosts (e.g. Render)
+# that default to `pip install -r requirements.txt` from the repo root.
+# The backend source lives in ./backend — prefer Render Blueprint (render.yaml)
+# or set Root Directory to "backend".
+-r backend/requirements.txt

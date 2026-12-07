@@ -1,0 +1,32 @@
+# Copy to backend/.env and fill in real values. NEVER commit .env.
+# Supabase PostgreSQL connection string (Supabase dashboard -> Project Settings -> Database -> Connection string)
+# Example: postgresql://postgres:<password>@db.<ref>.supabase.co:5432/postgres
+DATABASE_URL=sqlite:///./innerbloom.db
+JWT_SECRET_KEY=change-me-to-a-long-random-secret
+JWT_ALGORITHM=HS256
+JWT_EXPIRATION_MINUTES=10080
+
+# Comma-separated list of allowed frontend origins (exact matches)
+CORS_ORIGINS=http://localhost:5173,http://localhost:8080,https://innerbloom-minor-project.vercel.app
+# Regex for additional allowed origins (e.g. Vercel preview deployments for this project)
+CORS_ORIGIN_REGEX=^https://innerbloom-minor-project[a-z0-9-]*\.vercel\.app$
+
+# Bootstrap admin account (created on startup if no users exist)
+ADMIN_EMAIL=admin@innerbloom.app
+ADMIN_PASSWORD=Admin123!
+ADMIN_NAME=InnerBloom Admin
+
+# Groq wellness chatbot (server-side only — never expose this key to the frontend)
+# Create a key at https://console.groq.com/keys
+GROQ_API_KEY=
+GROQ_MODEL=openai/gpt-oss-120b
+AI_CONTEXT_MESSAGES=10
+AI_MAX_TOKENS=512
+AI_TEMPERATURE=0.7
+AI_TIMEOUT_SECONDS=30
+
+# WebRTC ICE servers for video calls (JSON array, served via authenticated API /api/calls/ice-config)
+# Include STUN and TURN entries. Keep credentials server-side only.
+# Example (Metered TURN):
+# WEBRTC_ICE_SERVERS=[{"urls":"stun:stun.relay.metered.ca:80"},{"urls":"turn:global.relay.metered.ca:80","username":"<user>","credential":"<cred>"},{"urls":"turn:global.relay.metered.ca:80?transport=tcp","username":"<user>","credential":"<cred>"},{"urls":"turn:global.relay.metered.ca:443","username":"<user>","credential":"<cred>"},{"urls":"turns:global.relay.metered.ca:443?transport=tcp","username":"<user>","credential":"<cred>"}]
+WEBRTC_ICE_SERVERS=
