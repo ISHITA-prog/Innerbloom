@@ -1,5 +1,4 @@
 # InnerBloom--Peer-Management-Platform
-By Alchemists
 
 ## About
 
@@ -116,10 +115,6 @@ We welcome contributions from the community! Please feel free to:
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-## Team
-
-**Alchemists** - A dedicated team passionate about mental health and technology.
 
 ## License
 
